@@ -1,51 +1,122 @@
-# Welcome to your My weather project
+# 🌤️ Klima - Weather Forecast
 
-## Project info
+A modern weather forecast web application focused on user experience, performance, and clean architecture. **Klima** allows users to quickly check the current weather and upcoming forecasts in an intuitive way.
 
-## How can I edit this code?
+---
 
-There are several ways of editing your application.
+## 📸 Preview
 
-**Use your preferred IDE**
+<!-- Add a screenshot or GIF here -->
 
-The only requirement is having Node.js & npm installed - [install with nvm](https://github.com/nvm-sh/nvm#installing-and-updating)
+<!-- ![Project Preview](./preview.png) -->
 
-Follow these steps:
+---
 
-```sh
-# Step 1: Clone the repository using the project's Git URL.
-git clone <YOUR_GIT_URL>
+## 🚀 Features
 
-# Step 2: Navigate to the project directory.
-cd <YOUR_PROJECT_NAME>
+* 🔍 Real-time city search
+* 🌡️ Current weather display
+* 📅 Multi-day forecast
+* ⏳ Loading states
+* ❌ Error handling (city not found, API errors, etc.)
+* 📱 Fully responsive design (mobile & desktop)
 
-# Step 3: Install the necessary dependencies.
-npm i
+---
 
-# Step 4: Start the development server with auto-reloading and an instant preview.
+## 🛠️ Tech Stack
+
+* **React**
+* **TypeScript**
+* **Vite**
+* **CSS / Tailwind / Styled Components** *(adjust based on your project)*
+* **Weather API** *(e.g., OpenWeather, WeatherAPI, etc.)*
+
+---
+
+## 📂 Project Structure
+
+```bash
+src/
+│
+├── components/
+│   ├── SearchBar.tsx
+│   ├── CurrentWeather.tsx
+│   ├── WeeklyForecast.tsx
+│   ├── Loading.tsx
+│   └── ErrorMessage.tsx
+│
+├── hooks/
+│   └── useWeather.ts
+│
+├── lib/
+│   └── weatherService.ts
+│
+├── App.tsx
+└── main.tsx
+```
+
+---
+
+## ⚙️ Getting Started
+
+### 1. Clone the repository
+
+```bash
+git clone https://github.com/Lucas-Cason/Klima.git
+```
+
+### 2. Navigate to the project folder
+
+```bash
+cd Klima
+```
+
+### 3. Install dependencies
+
+```bash
+npm install
+```
+
+or
+
+```bash
+bun install
+```
+
+### 4. Run the project
+
+```bash
 npm run dev
 ```
 
-**Edit a file directly in GitHub**
+---
 
-- Navigate to the desired file(s).
-- Click the "Edit" button (pencil icon) at the top right of the file view.
-- Make your changes and commit the changes.
+## 🔑 Environment Variables
 
-**Use GitHub Codespaces**
+If you're using a weather API, create a `.env` file in the root:
 
-- Navigate to the main page of your repository.
-- Click on the "Code" button (green button) near the top right.
-- Select the "Codespaces" tab.
-- Click on "New codespace" to launch a new Codespace environment.
-- Edit files directly within the Codespace and commit and push your changes once you're done.
+```env
+VITE_WEATHER_API_KEY=your_api_key_here
+```
 
-## What technologies are used for this project?
+---
 
-This project is built with:
+## 📌 Future Improvements
 
-- Vite
-- TypeScript
-- React
-- shadcn-ui
-- Tailwind CSS
+* 🌎 Automatic location detection
+* ⭐ Favorite cities
+* 🌙 Dark/Light mode
+* 📊 More weather details (humidity, wind, pressure)
+* 📡 Request caching for better performance
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Author
+
+Developed by **Lucas Eduardo Cason** 🚀

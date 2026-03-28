@@ -8,7 +8,7 @@ A modern weather forecast web application focused on user experience, performanc
 
 <!-- Add a screenshot or GIF here -->
 
-<!-- ![Project Preview](./preview.png) -->
+![Project Preview](./public/preview.png)
 
 ---
 
